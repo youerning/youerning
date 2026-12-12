@@ -31,6 +31,11 @@
 ### ✍️ 最近文章
 
 <!-- BLOG-POST-LIST:START -->
+- [创业日记:可持续性创业](https://youerning.top/post/startup/sustainable-startup/)
+- [tmux 快速入门不完全指南](https://youerning.top/post/tmux-quick-guide/)
+- [ssh协议不只是连接协议](https://youerning.top/post/ssh-not-just-protocol/)
+- [AdGuard Home 装了四年，日志我一次没看过](https://youerning.top/post/adguard-home-four-years/)
+- [使用手机遥控让AI干活这件事可太有趣了之开源项目篇](https://youerning.top/post/phone-remote-ai-opensource/)
 <!-- BLOG-POST-LIST:END -->
 
 ---
