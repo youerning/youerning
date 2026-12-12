@@ -1,0 +1,22 @@
+name: Latest blog posts
+
+on:
+  schedule:
+    # 02:00 Asia/Shanghai
+    - cron: "0 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update README with latest posts
+        uses: gautamkrishnar/blog-post-workflow@master
+        with:
+          feed_list: "https://youerning.top/index.xml"
+          max_post_count: 5
+          readme_path: ./README.md
